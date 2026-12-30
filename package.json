@@ -1,0 +1,45 @@
+{
+  "name": "discord-selfbot-v13-fix",
+  "version": "1.0.0",
+  "description": "Fix for discord.js-selfbot-v13 token revocations — live build number + coherent Firefox-web identity",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node examples/verify.js"
+  },
+  "keywords": [
+    "discord",
+    "selfbot",
+    "discord.js-selfbot-v13",
+    "token-fix",
+    "client-build-number",
+    "identity",
+    "4004",
+    "token-revocation",
+    "x-super-properties",
+    "fingerprint"
+  ],
+  "author": "KrArjan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KrArjan/discord-selfbot-v13-fix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KrArjan/discord-selfbot-v13-fix/issues"
+  },
+  "homepage": "https://github.com/KrArjan/discord-selfbot-v13-fix#readme",
+  "dependencies": {
+    "undici": "^6.0.0"
+  },
+  "peerDependencies": {
+    "discord.js-selfbot-v13": ">=2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "discord.js-selfbot-v13": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
