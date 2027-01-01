@@ -13,6 +13,11 @@ This module fixes that by:
 
 Two lines of code. Tokens stop dying.
 
+> 📖 **Using Python (`discord.py-self`) or another stack?** The problem and the fix are
+> the same everywhere. Read the portable, language-agnostic guide:
+> **[docs/TOKEN_REVOCATION_FIX.md](docs/TOKEN_REVOCATION_FIX.md)** — it covers JavaScript
+> *and* Python with copy-paste implementations for each.
+
 ---
 
 ## Table of Contents
